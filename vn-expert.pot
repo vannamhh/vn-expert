@@ -21,12 +21,15 @@ msgid "Custom expert shortcode for Flatsome theme"
 msgstr ""
 
 #. URI of the plugin
+msgid "https://github.com/vannamhh/vn-expert"
+msgstr ""
+
 #. Author URI of the plugin
-msgid "https://wpmasterynow.com"
+msgid "https://github.com/vannamhh"
 msgstr ""
 
 #. Author of the plugin
-msgid "Van Nam"
+msgid "Hoang Nam"
 msgstr ""
 
 #. Name of the plugin
