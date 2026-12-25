@@ -22,7 +22,7 @@ class VN_Expert_Plugin {
 	 *
 	 * @var string
 	 */
-	public $version = '2.2.0';
+	public $version = '2.2.1';
 
 	/**
 	 * Plugin directory path
@@ -61,7 +61,7 @@ class VN_Expert_Plugin {
 	private function define_constants() {
 		define( 'VN_EXPERT_PATH', $this->plugin_path );
 		define( 'VN_EXPERT_URL', $this->plugin_url );
-		define( 'VN_EXPERT_VERSION', '2.0.0' );
+		define( 'VN_EXPERT_VERSION', '2.2.1' );
 	}
 
 	/**

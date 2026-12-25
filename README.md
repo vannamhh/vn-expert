@@ -73,6 +73,10 @@ Your content here
 
 ## Changelog
 
+### 2.2.1
+- Security fix: escape shortcode output. Updating is recommended.
+- Fix a fatal error when Flatsome is not active.
+
 ### 1.0.0
 - Initial release
 - Added basic expert element
