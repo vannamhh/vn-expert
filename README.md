@@ -55,6 +55,11 @@ Biography goes here.
 
 ## Changelog
 
+### 2.2.1
+
+- Security fix: escape shortcode output. Updating is recommended.
+- Fix a fatal error when Flatsome is not active.
+
 ### 2.2.0
 
 - Keep the HTML valid when a long biography is shortened.

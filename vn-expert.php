@@ -3,7 +3,7 @@
  * Plugin Name: VN Expert
  * Plugin URI: https://github.com/vannamhh/vn-expert
  * Description: Custom expert shortcode for Flatsome theme
- * Version: 2.2.0
+ * Version: 2.2.1
  * Author: Hoang Nam
  * Author URI: https://github.com/vannamhh
  * License: GPL-2.0-or-later
