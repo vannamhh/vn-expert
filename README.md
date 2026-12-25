@@ -1,93 +1,84 @@
-# VN Expert - Flatsome UX Builder Element
+# VN Expert
 
-A WordPress plugin that adds a custom expert/team member element to the Flatsome UX Builder.
-
-## Description
-
-VN Expert extends Flatsome theme's UX Builder by adding a customizable expert/team member element. Perfect for displaying team members, speakers, or expert profiles with advanced layout options.
+A WordPress plugin that adds a profile element for team members, speakers and experts to the UX Builder, for sites built with the [Flatsome](https://uxthemes.com) theme.
 
 ## Features
 
-- Fully integrated with Flatsome UX Builder
-- Responsive design
-- Customizable options:
-  - Multiple style variants
-  - Custom padding
-  - Image support
-  - Biographical content
-  - Job title
-  - Custom CSS classes
+- **VN Expert** element: label, name, job title and biography on one side, photo on the other. The columns stack on mobile.
+- Shortens a biography longer than 120 words and adds a link that opens the full profile in a lightbox.
+- Padding options with separate values for desktop, tablet and mobile.
+- CSS class and visibility options.
+- Also works as a shortcode.
 
 ## Requirements
 
-- WordPress 5.0 or higher
-- Flatsome Theme 3.0 or higher
-- PHP 7.4 or higher
+- WordPress
+- Flatsome theme, active. The profile is rendered with Flatsome shortcodes and functions.
 
 ## Installation
 
-1. Download the plugin zip file
-2. Go to WordPress admin > Plugins > Add New
-3. Click "Upload Plugin"
-4. Upload the zip file
-5. Activate the plugin
+1. Download this repository and place it in `wp-content/plugins/vn-expert`.
+2. Activate **VN Expert** from the Plugins screen.
 
 ## Usage
 
-### Using UX Builder
+### UX Builder
 
-1. Open Flatsome's UX Builder
-2. Look for "VN Expert" in the Content elements
-3. Drag and drop into your page
-4. Customize the following options:
-   - Style (Normal, Center, Bold, Bold-Center)
-   - Speaker Title
-   - Name
-   - Job Title
-   - Image
-   - Content
+1. Open a page in the UX Builder.
+2. Add **VN Expert** from the Content category.
+3. Fill in the options and write the biography inside the element.
 
-### Using Shortcode
+### Shortcode
 
-```php
-[vn_expert 
-    style="normal"
-    speaker="Giảng viên chính"
-    name="Anh Nguyễn Văn A"
-    jobtitle="Business Manager"
-    image="path/to/image.jpg"
-]
-Your content here
+```
+[vn_expert speaker="Lead instructor" name="Jane Doe" jobtitle="Business Manager" image="123"]
+Biography goes here.
 [/vn_expert]
 ```
 
-## Options
+| Attribute | Default | Description |
+| --- | --- | --- |
+| `speaker` | `Giảng viên chính` | Label above the name |
+| `name` | | Name |
+| `jobtitle` | | Job title |
+| `image` | | Attachment ID or image URL |
+| `padding` | `6rem 0px 2rem 0px` | Padding of the text column on desktop |
+| `padding__md` | `2rem 0px 1rem 0px` | Padding on tablet |
+| `padding__sm` | | Padding on mobile |
+| `class` | `is-large` | CSS class |
+| `visibility` | | A Flatsome visibility class such as `hide-for-small` |
 
-| Option    | Type   | Default         | Description           |
-|-----------|--------|----------------|-----------------------|
-| style     | string | normal         | Layout style          |
-| speaker   | string | Giảng viên chính| Speaker title         |
-| name      | string |                | Expert's name        |
-| jobtitle  | string |                | Position/Job title   |
-| image     | url    |                | Expert's photo       |
+### Good to know
+
+- The name is yellow in the profile and dark green in the lightbox. These colors are set in the code, not in the options.
+- The default label (`Giảng viên chính`, "Lead instructor") and the link to the full profile (`Xem thêm chi tiết`, "View more details") are in Vietnamese.
 
 ## Changelog
 
+### 2.2.0
+
+- Keep the HTML valid when a long biography is shortened.
+
+### 2.1.0 to 2.1.2
+
+- Fix the profile layout and the color of the name.
+
+### 2.0.0
+
+- Shorten long biographies and show the full profile in a lightbox.
+
+### 1.0.1
+
+- Remove the unused style option.
+
 ### 1.0.0
-- Initial release
-- Added basic expert element
-- Integrated with Flatsome UX Builder
-- Added style options
-- Added responsive support
 
-## Support
+- Initial release.
 
-For support, please visit [WP Mastery Now](https://wpmasterynow.com)
+## Author
+
+Hoang Nam (https://github.com/vannamhh)
 
 ## License
 
-GPL v2 or later
-
-## Credits
-
-Developed by Van Nam
+GPL-2.0-or-later. See [LICENSE](LICENSE).

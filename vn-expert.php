@@ -1,11 +1,13 @@
 <?php
 /**
  * Plugin Name: VN Expert
- * Plugin URI: https://wpmasterynow.com
+ * Plugin URI: https://github.com/vannamhh/vn-expert
  * Description: Custom expert shortcode for Flatsome theme
  * Version: 2.2.0
- * Author: Van Nam
- * Author URI: https://wpmasterynow.com
+ * Author: Hoang Nam
+ * Author URI: https://github.com/vannamhh
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  * Text Domain: vn-expert
  * Domain Path: /languages
  *
